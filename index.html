@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>Lovee You Chinnuuu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="scene" aria-label="Animated particle portrait"></canvas>
+
+    <section class="intro" id="intro">
+      <div class="intro-card">
+        <div class="eyebrow">A LITTLE SURPRISE</div>
+        <h1>Make a moment<br>out of a photo.</h1>
+        <p>Choose a picture and let the dots tell the story.</p>
+        <label class="upload-button" for="photoInput">Choose a photo</label>
+        <input id="photoInput" type="file" accept="image/*">
+        <div class="file-name" id="fileName">No photo selected</div>
+        <button id="startButton" disabled>Start the surprise <span>↗</span></button>
+        <div class="hint">Best with a clear portrait · Your photo stays on this device</div>
+      </div>
+    </section>
+
+    <div class="loading" id="loading" aria-live="polite">Preparing your little surprise…</div>
+    <button class="replay" id="replayButton" hidden>Replay ↻</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
